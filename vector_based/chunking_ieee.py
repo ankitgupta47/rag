@@ -74,7 +74,7 @@ def _chunk_text_tokens(text: str, tokenizer, chunk_size: int, overlap_tokens: in
     return chunks
 
 def chunking_ieee_blocks(directory_path: str, tokenizer, chunk_size: int, overlap_tokens: int = 50) -> Dict[str, Dict[str, Any]]:
-    """IEEE structure-aware chunking."""
+    """IEEE structure-aware chunking of text."""
     documents = {}
 
     for filename in os.listdir(directory_path):
